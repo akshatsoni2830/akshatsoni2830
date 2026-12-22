@@ -1,6 +1,7 @@
 # Akshat Fichadiya
 
-Computer Engineering undergraduate interested in **trustworthy AI, computer vision, robotics and software engineering**.
+**Computer Engineering undergraduate · MBIT, CVM University**  
+Trustworthy AI · Computer vision · Robotics · Software engineering
 
 I build working prototypes and turn their failure cases into measurable engineering problems. My interests include evaluating model reliability, designing human-review workflows, and making AI systems useful under real-world constraints.
 
@@ -22,6 +23,14 @@ I'm particularly interested in:
 - Computer vision and edge AI
 - Reliable APIs, automated tests and reproducible evaluation
 - Hardware–software integration and robotics
+
+## Selected recognition
+
+- **First runner-up, Samartha 2025 national hackathon** — Team The Authenticators; ₹1.25 lakh team prize. [MBIT announcement](https://www.mbit.edu.in/?page_id=19846)
+- **Winner, COGNIZANCEX ’26** (February 2026). [MBIT Software Club record](https://www.mbit.edu.in/?page_id=3014)
+- **Runner-up, Projections** (February 2026). [MBIT Software Club record](https://www.mbit.edu.in/?page_id=3014)
+
+## Technical toolkit
 
 **Tools:** Python · JavaScript/TypeScript · React/Next.js · Flask/FastAPI · Node.js · PostgreSQL · PyTorch · OpenCV · MediaPipe · Git
 
