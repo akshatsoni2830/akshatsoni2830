@@ -15,7 +15,7 @@ I build working prototypes and turn their failure cases into measurable engineer
 
 ## Research-oriented engineering
 
-Doooodle's published English handwriting benchmark reports **3.7% character error on 30 clean IAM pages**. This is a narrow benchmark, not a claim of general accuracy: challenging phone photos and handwritten code remain much harder. The project records evaluation methods and known limitations so improvements can be compared honestly.
+Doooodle's published English handwriting benchmark reports **3.7% character error on 30 clean IAM pages**. This is a narrow benchmark, not a claim of general accuracy: challenging phone photos and handwritten code remain much harder. The project records evaluation methods and known limitations so improvements can be compared honestly. [Read the real-photo experiment report and release decision](https://github.com/akshatsoni2830/dooodleeeee/blob/master/backend/training/REAL_PHOTO_EXPERIMENTS.md).
 
 I'm particularly interested in:
 - Robustness and failure analysis of AI systems
